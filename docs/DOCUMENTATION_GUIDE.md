@@ -1,6 +1,6 @@
-# Documentation
+# Documentation Guide
 
-This folder contains project documentation that is kept up-to-date with the codebase.
+This folder contains project documentation that is kept up-to-date with the codebase. This guide explains how to maintain and update project documentation.
 
 ## Files
 
@@ -40,7 +40,7 @@ node scripts/update-structure-docs.js
 When adding new documentation files:
 
 1. Place them in this `docs/` folder
-2. Add a reference in this README
+2. Add a reference in this guide
 3. Follow the same update guidelines
 4. Use clear, descriptive filenames
 
