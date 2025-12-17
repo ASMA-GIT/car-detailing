@@ -84,6 +84,7 @@ For detailed structure documentation, see [docs/STRUCTURE.md](./docs/STRUCTURE.m
 
 - [Project Structure](./docs/STRUCTURE.md) - Detailed folder structure and organization
 - [Documentation Guide](./docs/DOCUMENTATION_GUIDE.md) - How to maintain project documentation
+- [Logging Guide](./docs/LOGGING.md) - Logging setup, usage, and how to access logs
 
 ## 🗄️ Database Setup (Optional)
 
