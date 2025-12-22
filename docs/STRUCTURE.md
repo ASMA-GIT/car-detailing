@@ -1,6 +1,6 @@
 # Project Structure
 
-> **Last Updated:** 2025-12-13 (Auto-generated)
+> **Last Updated:** 2025-12-22 (Auto-generated)
 > 
 > This document is automatically maintained to reflect the current project structure. Run `npm run docs:update-structure` to regenerate.
 
@@ -15,7 +15,8 @@ This document outlines the folder structure and organization of the car-detailin
    │  ├─ icon.png
    │  └─ splash-icon.png
    ├─ docs
-   │  ├─ README.md
+   │  ├─ DOCUMENTATION_GUIDE.md
+   │  ├─ LOGGING.md
    │  └─ STRUCTURE.md
    ├─ prisma
    │  ├─ migrations
@@ -31,9 +32,10 @@ This document outlines the folder structure and organization of the car-detailin
    │  │  │  └─ index.ts
    │  │  └─ client.ts
    │  ├─ components
-   │  │  └─ Button
-   │  │     ├─ Button.tsx
-   │  │     └─ index.ts
+   │  │  ├─ Button
+   │  │  │  ├─ Button.tsx
+   │  │  │  └─ index.ts
+   │  │  └─ Card
    │  ├─ constants
    │  │  ├─ colors.ts
    │  │  ├─ routes.ts
@@ -69,7 +71,8 @@ This document outlines the folder structure and organization of the car-detailin
    │  │  └─ themes.ts
    │  ├─ utils
    │  │  ├─ formatDate.ts
-   │  │  └─ helpers.ts
+   │  │  ├─ helpers.ts
+   │  │  └─ logger.ts
    │  ├─ App.tsx
    │  └─ index.tsx
    ├─ .env.example
@@ -82,10 +85,10 @@ This document outlines the folder structure and organization of the car-detailin
 
 ## File Count Summary
 
-- **Total TypeScript/TSX files in src/:** 31
-- **Total directories in src/:** 18
-- **Configuration files:** package.json, tsconfig.json, app.json, .env.example
-- **Documentation files:** README.md, docs/STRUCTURE.md
+- **Total TypeScript/TSX files in src/:** 32
+- **Total directories in src/:** 19
+- **Configuration files:** package.json, tsconfig.json, app.json
+- **Documentation files:** README.md, docs/DOCUMENTATION_GUIDE.md, docs/LOGGING.md, docs/STRUCTURE.md
 - **Prisma files:** schema.prisma
 
 ## Directory Breakdown
@@ -96,7 +99,7 @@ This document outlines the folder structure and organization of the car-detailin
 
 ### `/src/components/`
 - **Purpose:** Reusable UI components
-- **Current Components:** Button/
+- **Current Components:** Button/, Card/
 
 ### `/src/constants/`
 - **Purpose:** App-wide constants
@@ -132,7 +135,7 @@ This document outlines the folder structure and organization of the car-detailin
 
 ### `/src/utils/`
 - **Purpose:** Utility functions
-- **Files:** formatDate.ts, helpers.ts
+- **Files:** formatDate.ts, helpers.ts, logger.ts
 
 ## Best Practices & Recommendations
 
@@ -173,7 +176,7 @@ import { useAuth } from '@/hooks/useAuth';
 
 ### 7. **Prisma Setup**
 - Install Prisma: `npm install prisma @prisma/client`
-- Initialize: `npx prisma init` (already done)
+- Initialize: `npx prisma init`
 - Generate client: `npx prisma generate`
 - Run migrations: `npx prisma migrate dev`
 
